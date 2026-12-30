@@ -1,6 +1,6 @@
 [package]
 name = "kampay-cli"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.89"
 description = "Read your own bills from KAM Technologies' Patient Payment Center (unofficial). Placeholder: the readers wait on the route."
@@ -13,9 +13,9 @@ name = "kampay"
 path = "src/main.rs"
 
 [dependencies]
-pk-cli-core = { git = "https://github.com/piekstra/cli-common", tag = "v0.39.3" }
-pk-cli-config = { git = "https://github.com/piekstra/cli-common", tag = "v0.39.3" }
-pk-cli-selfupdate = { git = "https://github.com/piekstra/cli-common", tag = "v0.39.3" }
+pk-cli-core = { git = "https://github.com/piekstra/cli-common", tag = "v0.60.0" }
+pk-cli-config = { git = "https://github.com/piekstra/cli-common", tag = "v0.60.0" }
+pk-cli-selfupdate = { git = "https://github.com/piekstra/cli-common", tag = "v0.60.0" }
 clap = { version = "4", features = ["derive", "env"] }
 clap_complete = "4"
 serde = { version = "1", features = ["derive"] }
